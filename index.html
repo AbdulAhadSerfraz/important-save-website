@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookmarks</title>
+  <meta name="description" content="All my Chrome bookmarks in one place. Browse by folder or search.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b5bd6'/%3E%3Cpath d='M11 6.5h10a1 1 0 0 1 1 1V26l-6-3.7L10 26V7.5a1 1 0 0 1 1-1z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar" aria-label="Folders">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4-6.5 4V4.5a1 1 0 0 1 1-1z"/></svg>
+      </span>
+      <div class="brand-text">
+        <div class="brand-name">My Bookmarks</div>
+        <div class="brand-sub">Chrome bookmarks</div>
+      </div>
+    </div>
+
+    <div class="sidebar-search">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input id="search" type="search" placeholder="Search bookmarks…" aria-label="Search bookmarks" autocomplete="off" spellcheck="false">
+        <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="Bookmark folders"></nav>
+
+    <div class="sidebar-foot" id="sidebar-foot"></div>
+  </aside>
+
+  <div class="scrim" id="scrim"></div>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="icon-btn" id="menu-btn" type="button" aria-label="Open folders">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="topbar-title" id="topbar-title">Bookmarks</div>
+      <button class="icon-btn" id="topbar-search" type="button" aria-label="Search bookmarks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      </button>
+    </header>
+
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+
+  <script src="bookmarks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
