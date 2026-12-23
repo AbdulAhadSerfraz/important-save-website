@@ -20,12 +20,9 @@ This is my Chrome bookmarks as a simple static website. It has all my bookmarks,
 
 Option 1: Open `index.html` in your browser. This works directly from your computer.
 
-Option 2: Turn on GitHub Pages for this repo:
+Option 2: Open the live site: https://abdulahadserfraz.github.io/important-save-website/
 
-1. Open the repo **Settings** and then **Pages**.
-2. Set **Source** to **Deploy from a branch**.
-3. Pick branch `main` and folder `/ (root)`, then click **Save**.
-4. The site opens at https://abdulahadserfraz.github.io/important-save-website/
+The live site uses GitHub Pages. It serves the `main` branch from the `/ (root)` folder. GitHub Pages is already on for this repo. When you push a change to `main`, the live site updates in about 1 minute.
 
 ## Files
 
